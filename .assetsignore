@@ -1,0 +1,7 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+HOW-TO-EDIT.md
+node_modules
