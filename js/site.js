@@ -1,8 +1,8 @@
 /* The Clean Streak — site script.
    EDIT THESE LINES with the real contact info. Everything else updates itself. */
-var BUSINESS_TEXT_NUMBER = '';   // where price requests are texted, like '+17195550123'
-var BUSINESS_PHONE_SHOWN = '';   // how the number looks on the page, like '(719) 555-0123'
-var BUSINESS_EMAIL = '';         // used on computers that can't send texts, like 'hello@cleanstreak.com'
+var BUSINESS_TEXT_NUMBER = '+17195550148';   // where price requests are texted, like '+17195550123'
+var BUSINESS_PHONE_SHOWN = '(719) 555-0148';   // how the number looks on the page, like '(719) 555-0123'
+var BUSINESS_EMAIL = 'hello@thecleanstreakco.com';         // used on computers that can't send texts, like 'hello@cleanstreak.com'
 
 (function () {
   var CHIP = 'font: inherit; font-size: 15px; font-weight: 600; padding: 11px 18px; min-height: 46px; border-radius: 12px; cursor: pointer; text-align: left; ';
@@ -82,7 +82,7 @@ var BUSINESS_EMAIL = '';         // used on computers that can't send texts, lik
   // Home page pop-up form
   var modal = document.querySelector('.qmodal');
   if (modal) {
-    var notes = { streak: 'Your card starts with one punch, on us.', final: '[3] January spots left.' };
+    var notes = { streak: 'Your card starts with one punch, on us.', final: '3 January spots left.' };
     var sheet = modal.querySelector('.sheet');
     var open = function (ctx) {
       var wrap = modal.querySelector('[data-note-wrap]');
