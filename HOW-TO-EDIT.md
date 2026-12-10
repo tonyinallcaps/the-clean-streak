@@ -30,8 +30,8 @@ Search for `[Owner's first name]`, `[the hour`, `[8am–6pm`.
 ### 3. Prices (estimates for now)
 The prices are estimates. To change them, search for the dollar amount, like `$135–$165`. It appears on `pricing.html`, `index.html` (FAQ and add-ons), the three town pages, `deep-cleaning.html` (`$50 off`), `short-term-rentals.html` (`$95–$165`) and `careers.html` (`$18–$22`).
 
-### 4. Reviews and rating
-`index.html`: `[4.9]`, `[37]`, and the three `[Paste a real Google review…]` boxes.
+### 4. Reviews and rating (hidden until you have real ones)
+The review boxes and the Google star line are hidden for now. When you have real reviews (with the client's OK), search for `data-review hidden`, paste the review text and name over the bracket text, and delete `data-review hidden` from that box and its heading. Pages: `index.html`, the three town pages, `get-started.html`. Or ask Claude to do it.
 
 ### 5. Openings and promises
 `[3] openings left for January` (top banner on the home page), `[confirm]` next to Insured, and `[Confirm terms before launch.]` in the 24-hour promise.
