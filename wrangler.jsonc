@@ -1,5 +1,5 @@
 // Cloudflare settings: serve this folder as a plain static website.
-// Redeploy trigger: 2026-12-10
+// Redeploy trigger: 2026-12-10b
 {
   "name": "the-clean-streak",
   "compatibility_date": "2026-12-01",
