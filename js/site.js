@@ -110,3 +110,14 @@ var BUSINESS_EMAIL = 'hello@thecleanstreakco.com';         // used on computers 
     sheet.addEventListener('touchend', function (e) { var t = e.changedTouches[0]; if (t.clientY - y > 90 && sheet.scrollTop <= 0) close(); });
   }
 })();
+
+// Phone menu: the menu button opens and closes the header links.
+(function () {
+  document.querySelectorAll('.navtoggle').forEach(function (btn) {
+    var nav = btn.closest('nav');
+    function set(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); }
+    btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+    nav.querySelectorAll('.navlinks a, .navlinks button').forEach(function (el) { el.addEventListener('click', function () { set(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  });
+})();

@@ -16,7 +16,7 @@ For bigger changes (new sections, new pages, design changes), ask Claude in a ch
 
 ## Right now: sample site
 
-This site is a finished sample for the Common Ground portfolio. The reviews, prices, phone number (719) 555-0148 and email are made up for the demo. A line at the bottom of every page says so, and search engines are told to skip the site (`noindex` on every page and `robots.txt`).
+This site is a finished sample for the Common Ground portfolio. The reviews, prices, phone number (719) 555-0148 and email are made up for the demo. The sample-site note was removed on Dec 10 at the owner's request. Search engines are still told to skip the site (`noindex` on every page and `robots.txt`).
 
 ## Before using it for the real business
 
@@ -24,6 +24,6 @@ This site is a finished sample for the Common Ground portfolio. The reviews, pri
 2. Prices: search for the dollar amounts (like `$135–$165`) on `pricing.html`, `index.html`, the town pages, `deep-cleaning.html`, `short-term-rentals.html` and `careers.html`.
 3. Reviews and the 4.9-star line: replace them with real reviews (with the client's OK) on `index.html`, the town pages and `get-started.html`.
 4. Openings ("3 spots open for January"), service days on the town pages, and hours.
-5. Delete the `data-demo-note` line at the bottom of every page, delete `<meta name="robots" content="noindex">` from every page, and change `robots.txt` back to `Allow: /`.
+5. Delete `<meta name="robots" content="noindex">` from every page, and change `robots.txt` back to `Allow: /`.
 
 Or ask Claude to do all of this in one go.

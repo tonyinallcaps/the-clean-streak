@@ -27,6 +27,8 @@ details summary{cursor:pointer;list-style:none}
 details summary::-webkit-details-marker{display:none}
 .mbar{display:none}
 @media(max-width:720px){.mbar{display:flex}.sheet{left:0!important;right:0!important;top:auto!important;bottom:0!important;transform:none!important;width:100%!important;max-width:none!important;border-radius:24px 24px 0 0!important;max-height:92vh!important}footer{padding-bottom:120px!important}}
+.navtoggle{display:none}
+@media(max-width:900px){nav{position:relative;flex-wrap:nowrap!important}.navtoggle{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #D5DCE3;border-radius:12px;background:#fff;cursor:pointer;flex:none}.navlinks{display:none!important;position:absolute;top:100%;left:0;right:0;z-index:30;background:#fff;flex-direction:column;align-items:stretch!important;gap:0!important;padding:6px 24px 20px;border-bottom:1px solid #ECEFF3;box-shadow:0 18px 30px rgba(19,35,58,0.10);font-size:17px!important}nav.open .navlinks{display:flex!important}.navlinks>a,.navlinks>details>summary{padding:12px 0;min-height:48px;display:flex;align-items:center;border-bottom:1px solid #F0F3F6}.navlinks>button,.navlinks>a:last-child{margin-top:14px;justify-content:center;border-bottom:0}.navlinks details>div{position:static!important;box-shadow:none!important;border:0!important;padding:0 0 6px 6px!important;min-width:0!important}}
 </style>
 <script src="/js/site.js" defer></script>
 </head>
@@ -41,7 +43,8 @@ details summary::-webkit-details-marker{display:none}
 <svg width="52" height="39" viewBox="0 0 160 120" aria-hidden="true" style="flex-shrink: 0"><path d="M0 64 L36 20 L56 40 L82 8 L122 54 L140 36 L160 56 V64 Z" fill="#13233A"></path><path d="M82 8 L73.0 20.0 L78.0 17.0 L82 22.0 L86.0 17.0 L91.0 20.0 Z" fill="#FFFFFF"></path><path d="M0 64 H160 V120 H0 Z" fill="#0E7C76" opacity="0.18"></path><path d="M108 66 C 60 66, 52 80, 80 88 C 110 96, 104 114, 50 116" fill="none" stroke="#3FA7C9" stroke-width="16" stroke-linecap="round"></path><path d="M108 66 C 60 66, 52 80, 80 88 C 110 96, 104 114, 50 116" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 9"></path></svg>
 <span style="display: flex; flex-direction: column"><span style="font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 10px; letter-spacing: 2.5px; color: #0E7C76; line-height: 1.2">THE CLEAN</span><span style="font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 27px; letter-spacing: -0.8px; line-height: 0.95; color: #13233A"><span style="color: #3FA7C9">S</span>treak</span></span>
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-size: 15px; font-weight: 500">
+<button type="button" class="navtoggle" aria-expanded="false" aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#13233A" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<div class="navlinks" style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-size: 15px; font-weight: 500">
 <details style="position: relative"><summary style="color: #3A4A5E; display: flex; align-items: center; gap: 6px; min-height: 44px">Services<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3A4A5E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
 <div style="position: absolute; top: 48px; left: -16px; z-index: 20; background: #FFFFFF; border: 1px solid #E3E8EE; border-radius: 16px; box-shadow: 0 18px 40px rgba(19,35,58,0.12); padding: 10px; min-width: 260px; display: flex; flex-direction: column">
 <a href="#how" style="padding: 12px 14px; border-radius: 10px; text-decoration: none; color: #13233A"><span style="display: block; font-weight: 700">Recurring cleaning</span><span style="display: block; font-size: 13px; color: #5B6B7E">Every 1, 2 or 4 weeks</span></a>
@@ -282,7 +285,5 @@ details summary::-webkit-details-marker{display:none}
 </div>
 
 </div>
-<style>@media(max-width:720px){[data-demo-note]{padding-bottom:96px!important}}</style>
-<div data-demo-note style="font-family: Inter, system-ui, sans-serif; background: #F5F7F9; color: #5B6B7E; font-size: 13px; text-align: center; padding: 14px 20px 18px; border-top: 1px solid #E3E8EE">Sample website built by <strong style="color: #13233A">Common Ground</strong>. Reviews, prices and contact details are for demonstration.</div>
 </body>
 </html>
