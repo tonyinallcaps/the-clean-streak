@@ -27,8 +27,8 @@ Open `js/site.js` and fill in the top three lines:
 ### 2. Owner name, hours and reply time
 Search for `[Owner's first name]`, `[the hour`, `[8am–6pm`.
 
-### 3. Prices
-`pricing.html` and the FAQ answers: search for `$___` and `[$`.
+### 3. Prices (estimates for now)
+The prices are estimates. To change them, search for the dollar amount, like `$135–$165`. It appears on `pricing.html`, `index.html` (FAQ and add-ons), the three town pages, `deep-cleaning.html` (`$50 off`), `short-term-rentals.html` (`$95–$165`) and `careers.html` (`$18–$22`).
 
 ### 4. Reviews and rating
 `index.html`: `[4.9]`, `[37]`, and the three `[Paste a real Google review…]` boxes.
@@ -36,5 +36,5 @@ Search for `[Owner's first name]`, `[the hour`, `[8am–6pm`.
 ### 5. Openings and promises
 `[3] openings left for January` (top banner on the home page), `[confirm]` next to Insured, and `[Confirm terms before launch.]` in the 24-hour promise.
 
-### 6. Your domain (once you have one)
-Search for `YOURDOMAIN.com` and replace it in every page, `robots.txt` and `sitemap.xml`.
+### 6. Domain
+The site uses thecleanstreakco.com in every page, `robots.txt` and `sitemap.xml`. If the domain changes, search for `thecleanstreakco.com` and replace it.

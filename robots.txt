@@ -4,4 +4,4 @@ Disallow: /thanks
 Disallow: /refer
 Disallow: /get-started
 
-Sitemap: https://YOURDOMAIN.com/sitemap.xml
+Sitemap: https://thecleanstreakco.com/sitemap.xml
